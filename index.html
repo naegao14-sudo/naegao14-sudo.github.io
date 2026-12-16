@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="이음진학 - 다음 선택을 잇다. 2027 고입 내신 계산과 학습 분석">
+<meta name="google-adsense-account" content="ca-pub-4233388382732822">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4233388382732822" crossorigin="anonymous"></script>
+<title>이음진학 | 다음 선택을 잇다</title>
+<style>
+:root{--navy:#14284b;--blue:#2563eb;--blue-d:#1d4ed8;--pale:#f1f5f9;--ink:#111827;--muted:#6b7280;--line:#e5e7eb;--bg:#ffffff;--green:#047857;--red:#b91c1c}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.head{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:21px;color:var(--navy);text-decoration:none;letter-spacing:-.02em}
+.logo b{color:var(--blue)}
+nav{display:flex;gap:2px;flex-wrap:wrap}
+nav button{background:transparent;color:#374151;padding:8px 11px;border-radius:8px;font-size:14px;font-weight:600}
+nav button:hover{background:var(--pale)}
+button,.btn{border:0;border-radius:8px;padding:10px 14px;background:var(--pale);color:#1f2937;font-weight:600;font-size:14px;cursor:pointer}
+button:hover{background:#e5e7eb}
+nav button.active,.primary{background:var(--blue);color:#fff}
+nav button.active:hover,.primary:hover{background:var(--blue-d)}
+button:disabled{opacity:.55;cursor:default}
+main{padding:28px 0 64px}
+.tab{display:none}.tab.active{display:block}
+.hero{background:var(--navy);color:#fff;border-radius:12px;padding:48px 40px;margin-bottom:20px}
+.hero h1{font-size:clamp(28px,4.5vw,40px);margin:0 0 10px;letter-spacing:-.03em;line-height:1.2}
+.hero p{color:#cbd5e1;margin:0 0 24px;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:16px}
+.card h2,.card h3{color:var(--navy);margin:0 0 10px;letter-spacing:-.01em}
+.card h2{font-size:19px}.card h3{font-size:16px}
+.muted,small{color:var(--muted)}
+.feature p{color:var(--muted);margin:0 0 14px;font-size:14px}
+.notice{background:#f8fafc;border:1px solid var(--line);padding:12px 14px;border-radius:10px;color:#334155;margin:12px 0;font-size:14px}
+.field{display:flex;flex-direction:column;gap:6px;margin:12px 0}
+.field label{font-size:13px;font-weight:600;color:#374151}
+.field input,.field select,.field textarea{width:100%;padding:10px 12px;border:1px solid #d1d5db;border-radius:8px;font:inherit;background:#fff;color:var(--ink)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid #bfdbfe;border-color:var(--blue)}
+.field textarea{min-height:88px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:end}
+.row>.field{flex:1;min-width:130px}
+.metric{background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:14px}
+.metric strong{font-size:24px;color:var(--navy);display:block}
+.chips{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:10px}
+.chips button{font-size:13px;padding:8px 11px}
+.scoretable{width:100%;border-collapse:collapse}
+.scoretable td,.scoretable th{border-bottom:1px solid var(--line);padding:8px;text-align:left}
+.scoretable th{color:var(--muted);font-weight:600;font-size:13px}
+.pill{display:inline-block;padding:3px 9px;border-radius:6px;background:var(--pale);color:#334155;font-size:12px;font-weight:600}
+.sem{border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0}
+.sem h4{margin:0 0 6px;color:var(--navy);font-size:14px}
+.semgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(95px,1fr));gap:8px}
+.semgrid label{font-size:12px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
+.semgrid input{width:100%;padding:8px;border:1px solid #d1d5db;border-radius:8px;font:inherit}
+.result{padding:16px;background:#f8fafc;border:1px solid var(--line);border-radius:10px;margin-top:14px}
+.good{color:var(--green)}.bad{color:var(--red)}
+.chat{height:270px;overflow:auto;border:1px solid var(--line);border-radius:10px;padding:12px;background:#fff}
+.bubble{padding:10px 12px;border-radius:10px;margin:8px 0;max-width:90%;white-space:pre-wrap;font-size:14px}
+.bot{background:var(--pale)}.user{background:#eff6ff;margin-left:auto}
+.bar{height:8px;background:#e5e7eb;border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--blue)}
+footer{background:#f8fafc;border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:13px}
+footer p{margin:6px 0 0}footer a{color:#4b5563}
+.auth-card{max-width:420px;margin:0 auto}
+.subtabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:14px}
+.subtabs button{background:transparent;border-radius:0;padding:9px 4px;margin-right:16px;color:var(--muted);font-weight:600;border-bottom:2px solid transparent;margin-bottom:-1px}
+.subtabs button:hover{background:transparent;color:var(--navy)}
+.subtabs button.active{color:var(--blue);border-bottom-color:var(--blue)}
+.auth-status{font-size:13px;color:#374151;background:#f8fafc;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:0 0 4px;min-height:38px}
+.auth-status.ok{background:#f0fdf4;border-color:#bbf7d0;color:#166534}
+.auth-status.err{background:#fef2f2;border-color:#fecaca;color:#991b1b}
+.auth-btn{width:100%;margin-top:6px}
+.linkbtn{background:transparent;color:var(--blue);padding:6px 0;font-weight:600;font-size:13px}
+.linkbtn:hover{background:transparent;text-decoration:underline}
+.inline-row{display:flex;gap:8px;align-items:center}
+.inline-row .field{flex:1;margin:0}
+.inline-row button{white-space:nowrap}
+.field-msg{font-size:12px;color:var(--muted);min-height:16px;margin-top:4px}
+.field-msg.ok{color:var(--green)}.field-msg.err{color:var(--red)}
+.keep-row{display:flex;align-items:center;gap:8px;font-size:13px;color:#374151;margin:10px 0 0;cursor:pointer;user-select:none}
+.keep-row input{width:16px;height:16px;margin:0;accent-color:var(--blue)}
+#resendBtn[hidden],#checkVerifiedBtn[hidden],#signupPane[hidden],#loginPane[hidden],#authAccount[hidden],#authPanes[hidden]{display:none}
+.account-box{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:10px}
+.save-status{font-size:13px;color:var(--muted);margin-top:2px}
+details.faq{border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:8px 0;background:#fff}
+details.faq summary{cursor:pointer;font-weight:600;color:var(--navy);font-size:14px}
+details.faq p{margin:8px 0 0;color:#374151;font-size:14px}
+.faq-h3{margin:0 0 8px;color:var(--navy);font-size:16px}
+.faq-group{margin-top:14px}
+.faq-group>h4{margin:0 0 6px;color:var(--navy);font-size:14px}
+.q-item{border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-top:12px}
+.q-head{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:4px}
+.q-title{font-weight:700;color:var(--navy);font-size:15px}
+.q-meta{font-size:12px;color:var(--muted)}
+.q-body{white-space:pre-wrap;font-size:14px;margin:4px 0 8px;color:#1f2937;word-break:break-word}
+.q-answers{border-top:1px dashed var(--line);margin-top:8px;padding-top:6px}
+.a-item{padding:8px 10px;background:#f8fafc;border:1px solid var(--line);border-radius:8px;margin-top:8px}
+.q-answer-form{display:flex;gap:8px;align-items:flex-end;margin-top:8px}
+.q-answer-form textarea{flex:1;min-height:44px;padding:8px 10px;border:1px solid #d1d5db;border-radius:8px;font:inherit}
+.linkbtn.danger{color:var(--red)}
+@media(max-width:640px){.head{padding:10px 0;gap:6px}.hero{padding:30px 22px}nav button{padding:7px 8px;font-size:13px}.wrap{padding:0 14px}}
+</style></head><body>
+<header><div class="wrap head"><a class="logo" href="#" onclick="go('home')">이음<b>진학</b></a><nav id="nav">
+<button class="active" data-tab="home">홈</button><button data-tab="goip">가내신 계산</button><button data-tab="sim">목표 시뮬레이터</button><button data-tab="report">내신 분석</button><button data-tab="regions">지역별 요점</button><button data-tab="coach">학습 코치</button><button data-tab="resources">자료실</button><button data-tab="questions">질문</button><button data-tab="account">로그인</button>
+</nav></div></header>
+<main class="wrap">
+<section id="home" class="tab active"><div class="hero"><h1>다음 선택을 잇다.</h1><p>2027학년도 고입 내신 계산과 학습 분석을 한곳에서.</p><button class="primary" onclick="go('goip')">가내신 계산 시작</button></div><div class="grid">
+<div class="card feature"><h3>지역별 가내신</h3><p>17개 시·도 기준으로 학기 성적과 출결·봉사·비교과를 계산합니다.</p><button onclick="go('goip')">계산하기</button></div>
+<div class="card feature"><h3>목표 점수 시뮬레이터</h3><p>출결·봉사 개선 효과와 남은 학기 목표 성취도를 살펴봅니다.</p><button onclick="go('sim')">시뮬레이션</button></div>
+<div class="card feature"><h3>내신 분석 리포트</h3><p>과목별 평가 비중과 교과군별 학습 현황을 정리합니다.</p><button onclick="go('report')">분석하기</button></div>
+<div class="card feature"><h3>학습 코치</h3><p>입력한 계산값을 바탕으로 학습 방향을 안내합니다.</p><button onclick="go('coach')">질문하기</button></div></div></section>
+
+<section id="goip" class="tab"><div class="card"><h2>2027학년도 고입 가내신 계산기</h2>
+<div class="row"><div class="field"><label>시·도 선택</label><select id="region"><option value="">시·도를 선택하세요</option></select></div><div class="field" id="busanOptField" hidden><label>부산 자유학기 선택</label><select id="busanOpt"><option value="">자유학기 운영 학기 선택</option><option value="one">자유학기 1개 학기 운영</option><option value="two">자유학기 2개 학기 운영</option></select></div></div>
+<div id="regionInfo" class="notice"></div><div id="goipInputs"></div><button class="primary" onclick="calculate()">내 점수 계산하기</button><div id="goipResult"></div></div></section>
+
+<section id="sim" class="tab"><div class="card"><h2>목표 점수 시뮬레이터</h2><p id="simRegion" class="muted"></p><div id="simResult" class="result">먼저 가내신 계산 탭에서 성적을 입력해 주세요.</div>
+<div class="row"><div class="field"><label>목표 총점</label><input id="targetTotal" type="number" min="0" step=".1" placeholder="목표 점수"></div><div class="field"><label>남은 반영 학기 수</label><input id="remainingSem" type="number" min="0" max="6" placeholder="예: 2"></div></div><button class="primary" onclick="simulate()">시뮬레이션 계산</button></div></section>
+
+<section id="report" class="tab"><div class="card"><h2>내신 분석 리포트</h2><p class="muted">과목별 수행·중간·기말 점수를 입력하세요.</p>
+<div class="row"><div class="field"><label>등급 체계</label><select id="gradeScheme"><option value="">등급 체계 선택</option><option value="9">9등급</option><option value="5">5등급</option></select></div><div class="field"><label>평가 방식</label><select id="careerMode"><option value="">평가 방식 선택</option><option value="135">진로선택 참고환산 1·3·5</option><option value="123">1·2·3</option><option value="246">2·4·6</option></select></div></div>
+<div id="subjects"></div><button onclick="addSubject()">+ 과목 추가</button> <button class="primary" onclick="buildReport()">리포트 만들기</button><div id="reportResult"></div></div></section>
+
+<section id="regions" class="tab"><div class="card"><h2>지역별 전형 요점</h2><div class="row"><div class="field" style="max-width:240px"><label for="regionRegions">시·도 선택</label><select id="regionRegions"></select></div></div><div id="regionCards" class="grid"></div></div></section>
+
+<section id="coach" class="tab"><div class="card"><h2>학습 코치</h2><div class="chips"><button onclick="askChip('출결 만점이면 몇 점 올라?')">출결 만점이면?</button><button onclick="askChip('봉사 만점이면 몇 점 올라?')">봉사 만점이면?</button><button onclick="askChip('미인정 결석 2일이면 몇 점 깎여?')">결석 2일 영향</button><button onclick="askChip('우리 지역 봉사 만점은 몇 시간이야?')">봉사 만점 시간</button><button onclick="askChip('목표 점수까지 필요한 학기 평균은?')">목표 학기 평균</button><button onclick="askChip('어느 과목부터 올리는 게 효율적이야?')">효율 과목</button></div><div id="chat" class="chat" aria-live="polite"><div class="bubble bot">안녕하세요. 가내신 계산이나 내신 분석을 먼저 입력하면 실제 계산값을 바탕으로 안내할 수 있어요.</div></div><div class="row"><div class="field" style="flex:5"><label>질문 입력</label><input id="chatInput" placeholder="예: 출결 만점이면 몇 점 올라?"></div><button class="primary" onclick="ask()">질문 보내기</button></div></div></section>
+
+<section id="resources" class="tab"><div class="card"><h2>공식 자료실</h2><ul><li><a href="https://www.schoolinfo.go.kr/" target="_blank" rel="noopener">학교알리미</a></li><li><a href="https://www.moe.go.kr/" target="_blank" rel="noopener">교육부</a></li><li><a href="https://www.career.go.kr/" target="_blank" rel="noopener">커리어넷</a></li><li><a href="https://www.neis.go.kr/" target="_blank" rel="noopener">나이스</a></li></ul></div></section>
+<section id="questions" class="tab"><div class="card"><h2>질문 · 답변</h2><h3 class="faq-h3">자주 묻는 질문(FAQ)</h3><div class="faq-group"><h4>고입 내신</h4><details class="faq"><summary>지역마다 가내신 만점이 100·200·300점으로 다른 이유는?</summary><p>2027학년도 고입 전형은 시·도 교육청이 각각 산출 기준을 정합니다. 교과 점수만 100점 또는 200점 기준으로 보는 지역이 있고, 교과에 출결·봉사·비교과(창의적 체험활동)를 더해 300점 만점으로 환산하는 지역도 있어요. 그래서 같은 성적도 시·도에 따라 보이는 점수가 달라집니다. 이음진학은 각 시·도 공시 기준을 그대로 반영해 계산합니다.</p></details><details class="faq"><summary>자유학기제 학기는 어떻게 반영되나요?</summary><p>자유학기(자유학년제) 학기는 교과 성적을 산출하지 않아 지역별로 반영 방식이 다릅니다. 부산처럼 자유학기 1개·2개 학기 운영 여부를 고르는 지역은 계산기에서 선택할 수 있고, 자유학기 학기는 제외하고 나머지 학기로 평균을 냅니다. 세부 기준은 해당 연도 전형 요강을 확인하세요.</p></details><details class="faq"><summary>미인정 결석·봉사 점수는 얼마나 영향이 있나요?</summary><p>출결과 봉사의 배점·감점 기준은 시·도마다 다릅니다. 미인정 결석 일수에 따라 감점이 커지거나, 봉사 시간을 채우면 만점이 되는 식이에요. 가내신 계산 탭에서 출결·봉사 항목을 입력하면 해당 시·도 기준으로 반영됩니다.</p></details><details class="faq"><summary>특목·자사고 지원 시 주의할 점은?</summary><p>특목고·자사고는 일반고와 달리 자기주도학습전형, 면접, 추천 등이 함께 반영될 수 있고 학교별로 지원 자격과 내신 반영 방식이 다릅니다. 이 사이트의 가내신은 참고용이므로 지원하려는 학교의 모집 요강을 꼭 확인하세요.</p></details></div><div class="faq-group"><h4>수시·고등 내신</h4><details class="faq"><summary>2022 개정 5등급제와 9등급제는 어떻게 다른가요?</summary><p>2022 개정 교육과정(현재 고1부터)은 성취도를 A~E 5개 등급(10%·24%·32%·24%·10%)으로 나누는 5등급제입니다. 기존 9등급제는 상위 4%가 1등급이지만 5등급제는 상위 10%가 1등급이에요. 등급 구간과 과목별 환산 방식이 달라 대학별 환산 점수도 달라집니다.</p></details><details class="faq"><summary>이수단위 가중평균은 어떻게 계산하나요?</summary><p>과목별 (등급 × 이수단위)를 모두 더한 뒤 총 이수단위로 나눈 값입니다. 예를 들어 2등급 4단위, 3등급 2단위라면 (2×4 + 3×2) ÷ 6 = 2.33등급이에요. 이수단위가 큰 과목의 등급이 평균에 더 크게 반영됩니다.</p></details><details class="faq"><summary>진로선택과목은 어떻게 반영되나요?</summary><p>진로선택과목(성취도 A~C)은 대학·전형별로 반영 방식이 다릅니다. 성취도를 등급으로 환산해 반영하는 곳, 참고 자료로만 보는 곳, 아예 반영하지 않는 곳이 있어요. 지원하려는 대학의 수시 전형 안내를 확인하세요.</p></details></div><div class="faq-group"><h4>이음진학 이용</h4><details class="faq"><summary>Gmail 인증 링크는 왜 가입한 브라우저(Safari 등)에서 열어야 하나요?</summary><p>이음진학은 보안을 위해 PKCE 방식을 사용합니다. 가입할 때 브라우저에 일회용 확인값이 저장되고, 인증 링크를 누르면 Supabase가 그 확인값과 링크의 코드를 맞춰 로그인을 완료해요. 그래서 Gmail 앱 내부 브라우저처럼 다른 브라우저에서 링크를 열면 인증이 완료되지 않습니다. 같은 기기에서 가입할 때 사용한 브라우저(Safari, Chrome 등)로 링크를 열어 주세요.</p></details><details class="faq"><summary>자동 저장과 로그인 유지는 어떻게 쓰나요?</summary><p>로그인하면 계산기 입력값이 바뀔 때마다 계정에 자동 저장되고, 다시 로그인해도 저장된 내용을 불러옵니다. 로그인 탭의 '로그인 유지'를 체크하면 브라우저를 닫았다 열어도 로그인이 유지되고, 체크를 풀면 탭을 닫을 때 로그아웃됩니다.</p></details><details class="faq"><summary>FAQ에 없는 질문은 어디에 남기나요?</summary><p>아래 '직접 질문·답변' 게시판에 남겨 주세요. 로그인하면 질문과 답변을 작성할 수 있고, 본인이 쓴 글은 삭제할 수 있습니다. 로그인하지 않아도 질문과 답변 목록은 볼 수 있어요.</p></details></div><hr style="border:0;border-top:1px solid var(--line);margin:22px 0"><h3 class="faq-h3" id="qnaTop">직접 질문 · 답변</h3><p class="muted">궁금한 점을 남기면 서로 답해 줄 수 있어요.</p><div id="qnaLoginNotice" class="notice">로그인하면 질문·답변을 남길 수 있습니다.</div><div id="qnaFormWrap" hidden><div class="row"><div class="field" style="max-width:180px"><label for="qnaCategory">분류</label><select id="qnaCategory"><option value="">분류 선택</option><option value="고입">고입</option><option value="수시">수시</option><option value="사이트 이용">사이트 이용</option><option value="기타">기타</option></select></div><div class="field"><label for="qnaTitle">질문 제목</label><input id="qnaTitle" maxlength="120" placeholder="질문 제목을 입력하세요"></div></div><div class="field"><label for="qnaBody">질문 내용</label><textarea id="qnaBody" maxlength="2000" placeholder="궁금한 점을 자세히 적어 주세요."></textarea></div><button class="primary" onclick="ieumAskQuestion()">질문 남기기</button></div><div id="qnaStatus" class="auth-status" hidden></div><div id="qnaList"></div></div></section>
+<section id="account" class="tab"><div class="card auth-card"><h2>로그인</h2><div id="authStatus" class="auth-status">연결 상태 확인 중…</div><div id="authPanes"><div class="subtabs" role="tablist"><button id="subLogin" class="active" onclick="showAuthPane('login')">로그인</button><button id="subSignup" onclick="showAuthPane('signup')">회원가입</button></div>
+<div id="loginPane"><div class="field"><label for="loginUser">아이디</label><input id="loginUser" autocomplete="username"></div><div class="field"><label for="loginPass">비밀번호</label><input id="loginPass" type="password" autocomplete="current-password"></div><button class="primary auth-btn" onclick="login()">로그인</button><label class="keep-row"><input id="loginKeep" type="checkbox" checked onchange="ieumSetRemember(this.checked)"> 로그인 유지</label></div>
+<div id="signupPane" hidden><div class="field"><label for="signupUser">아이디</label><div class="inline-row"><div class="field"><input id="signupUser" autocomplete="username" placeholder="영문 소문자·숫자·밑줄 4~20자"></div><button onclick="checkUsername()">중복 확인</button></div><div id="usernameCheck" class="field-msg"></div></div>
+<div class="field"><label for="signupEmail">Gmail 주소</label><input id="signupEmail" type="email" placeholder="example@gmail.com"></div>
+<div class="field"><label for="signupPass">비밀번호 (8자 이상)</label><input id="signupPass" type="password" autocomplete="new-password"></div>
+<div class="field"><label for="signupPass2">비밀번호 확인</label><input id="signupPass2" type="password" autocomplete="new-password"><div id="passMatch" class="field-msg"></div></div>
+<button class="primary auth-btn" onclick="signup()">인증 메일 보내기</button>
+<button id="resendBtn" class="linkbtn" hidden onclick="resend()">인증 메일 다시 받기</button>
+<button id="checkVerifiedBtn" class="linkbtn" hidden onclick="checkVerified()">인증 완료 확인</button></div></div>
+<div id="authAccount" hidden><div class="account-box"><div><b id="accountName"></b><div id="saveStatus" class="save-status"></div></div><button onclick="logout()">로그아웃</button></div></div></div></section>
+</main><footer><div class="wrap">© 2026 이음진학 · <a href="privacy.html">개인정보 안내</a><p>모든 계산은 참고용이며, 실제 전형은 해당 교육청 공식 산출 기준과 학교생활기록부를 확인하세요.</p></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js?v=15"></script><script src="calc.js?v=15"></script><script src="app-backend.js?v=15"></script><script>
+const $=id=>document.getElementById(id);let lastResult=null,lastInput=null,lastReport=null;
+function go(id){document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x.id===id));document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('active',x.dataset.tab===id));window.scrollTo(0,0)}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>go(b.dataset.tab));
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function field(label,key,val='',type='number'){return `<label>${label}<input type="${type}" data-key="${key}" value="${val}" step="any"></label>`}
+function regionCfg(){const id=$('region').value;return id&&NLAB.REGIONS.some(r=>r.id===id)?NLAB.regionById(id):null}
+function setupRegions(){ $('region').innerHTML='<option value="">시·도를 선택하세요</option>'+NLAB.REGIONS.map(r=>`<option value="${r.id}">${r.name}</option>`).join(''); const r2=$('regionRegions'); if(r2){r2.innerHTML=$('region').innerHTML; r2.onchange=()=>{$('region').value=r2.value; renderGoip(); if(window.ieumScheduleSave)window.ieumScheduleSave();};} $('region').onchange=()=>{renderGoip(); if(window.ieumScheduleSave)window.ieumScheduleSave();}; $('region').value=''; renderGoip() }
+function renderGoip(){const cfg=regionCfg();if(!cfg){$('regionInfo').innerHTML='먼저 시·도를 선택해 주세요.';$('goipInputs').innerHTML='';syncRegion();return}$('regionInfo').innerHTML=`<b>${cfg.name} · ${cfg.year}학년도</b><br>${esc(cfg.tag)}`;
+let html='';
+if(cfg.subject.mode==='rank'){
+ if(cfg.subject.kind==='incheon')html+=`<div class="card"><h3>교과 석차 입력</h3><div class="semgrid">${field('평균평점 대상자 수','rank.n')}${field('1·2학년 평균평점 석차','rank.r12')}${field('3학년 평균평점 석차','rank.r3')}</div></div>`;
+ else if(cfg.subject.kind==='chungbuk')html+=`<div class="card"><h3>학기별 석차백분율 (%)</h3><div class="semgrid">${['1','21','22','31','32'].map(k=>field(k==='1'?'1학년':'학년·학기 '+k,'rank.m.'+k)).join('')}</div></div>`;
+ else html+=`<div class="card"><h3>석차 입력</h3><div class="semgrid">${field('개인 석차','rank.rank')}${field('학년 재적수','rank.n')}${field('석차백분율 (%) · 해당 시','rank.pct')}</div></div>`;
+}else if(cfg.subject.mode==='lowest'){html+=`<div class="card"><h3>2·3학년 성취도 과목 수</h3><p class="muted">P 과목은 제외하고 E/C 등 최하위 성취도 개수를 입력하세요.</p>${[2,3].map(g=>[1,2].map(s=>`<div class="sem"><h4>${g}학년 ${s}학기</h4><div class="semgrid">${field('5단계 E 개수','sems.'+g+'-'+s+'.e')}${field('3단계 C 개수','sems.'+g+'-'+s+'.art.c')}${field('전체 이수 과목수','sems.'+g+'-'+s+'.total')}</div></div>`).join('')).join('')}</div>`}
+else if(cfg.subject.group){
+ let sems=[1,2,3].flatMap(g=>[1,2].map(s=>({g,s})));
+ html+='<div class="card"><h3>학기별 성취도 개수 · 원점수 평균</h3><p class="muted">충남은 1·2학년 통합 및 3학년을 별도 묶음으로, 전북도 1·2학년 묶음과 3학년 묶음으로 엔진이 계산합니다.</p>';
+ sems.forEach(s=>{let k=s.g+'-'+s.s;html+=`<div class="sem"><h4>${s.g}학년 ${s.s}학기</h4><div class="semgrid">${['a','b','c','d','e'].map((v,i)=>field(['A 개수','B 개수','C 개수','D 개수','E 개수'][i],`sems.${k}.${v}`)).join('')}${field('원점수 평균','sems.'+k+'.raw')}${['a','b','c'].map((v,i)=>field('체육·예술 '+['A','B','C'][i],`sems.${k}.art.${v}`)).join('')}</div></div>`});
+ if(cfg.id==='chungnam')html+=`<div class="card"><h3>충남 내신성적 환산 참고</h3><div class="semgrid">${field('석차백분율(%)','rank.pct')}</div><p class="muted">입력하면 엔진의 내신성적 환산값(150점 체계)을 함께 표시합니다.</p></div>`;
+ html+='</div>';
+}else{
+ let sems=cfg.subject.sems||[];html+='<div class="card"><h3>학기별 교과 성적</h3><p class="muted">성취도 개수는 해당 학기 과목 수를 입력합니다. 원점수 평균이 반영되는 지역은 원점수 평균도 입력하세요.</p>';
+ sems.forEach(s=>{let k=s.g+'-'+s.s;html+=`<div class="sem"><h4>${s.g}학년 ${s.s}학기 ${s.a===0?'(가중치 없음/확인 필요)':''}</h4><div class="semgrid">${['a','b','c','d','e'].map((v,i)=>field(['A 개수','B 개수','C 개수','D 개수','E 개수'][i],`sems.${k}.${v}`)).join('')}${field('원점수 평균','sems.'+k+'.raw')}</div></div>`});
+ if(cfg.subject.art==='sep'||cfg.subject.art==='mean')html+='<h4>체육·예술 성취도 개수</h4>'+sems.map(s=>`<div class="sem"><h4>${s.g}학년 ${s.s}학기</h4><div class="semgrid">${['a','b','c'].map((v,i)=>field(['A','B','C'][i],`sems.${s.g}-${s.s}.art.${v}`)).join('')}</div></div>`).join('');
+ if(cfg.subject.art==='all'||cfg.subject.art==='norm')html+=`<div class="sem"><h4>체육·예술 통합 성취도</h4><div class="semgrid">${['a','b','c'].map((v,i)=>field(['A','B','C'][i],`art.${v}`)).join('')}</div></div>`;
+ html+='</div>';
+}
+html+=`<div class="card"><h3>출결 · 봉사 · 비교과</h3><p class="muted">결석은 미인정 결석을 기준으로 입력하세요. 지각·조퇴·결과는 엔진에서 3회를 결석 1일로 환산합니다.</p><h4>출결(학년별)</h4>${[1,2,3].map(g=>`<div class="sem"><b>${g}학년</b><div class="semgrid">${field('미인정 결석','attend.'+g+'.absent')}${field('미인정 지각','attend.'+g+'.late')}${field('미인정 조퇴','attend.'+g+'.early')}${field('미인정 결과','attend.'+g+'.miss')}</div></div>`).join('')}
+<h4>봉사</h4><div class="semgrid">${[1,2,3].map(g=>field(g+'학년 봉사시간','vol.'+g)).join('')}${cfg.vol.mode==='total'?field('3년 합계 봉사시간','vol.total'):''}${cfg.vol.add?[1,2,3].map(g=>field(g+'학년 봉사 가산점','volAdd.'+g)).join(''):''}</div>
+<h4>비교과 / 수기 입력 항목</h4>${(cfg.extras||[]).map(ex=>`<div class="sem"><b>${esc(ex.label)} · 최대 ${ex.max}</b><div class="semgrid">${ex.mode==='manual'?field('통지표 점수','extras.'+ex.key+'.total'):[1,2,3].map(g=>field(g+'학년 가산점','extras.'+ex.key+'.'+g)).join('')}</div></div>`).join('')}
+${cfg.attend.mode==='manual'?field('출결 통지표 점수 직접 입력','attend.total'):''}</div>`;
+$('goipInputs').innerHTML=html;
+ syncRegion();
+}
+function readInputs(){let o={sems:{},attend:{},vol:{},extras:{},rank:{},art:{},opts:{busan2:$('busanOpt').value==='two'}};document.querySelectorAll('#goipInputs [data-key]').forEach(el=>{let v=el.value===''?'':Number(el.value),p=el.dataset.key.split('.');let cur=o;for(let i=0;i<p.length-1;i++)cur=cur[p[i]]||(cur[p[i]]={});cur[p[p.length-1]]=v});return o}
+function restoreGoip(){
+ let saved=null;try{saved=JSON.parse(localStorage.getItem('ieum_goip_v1')||'null')}catch(e){}
+ if(!saved||!saved.region||!NLAB.REGIONS.some(r=>r.id===saved.region)){$('region').value='';renderGoip();return;}
+ $('region').value=saved.region;
+ if(saved.busanOpt)$('busanOpt').value=saved.busanOpt;
+ renderGoip();
+ const input=saved.input||{};
+ document.querySelectorAll('#goipInputs [data-key]').forEach(el=>{
+  let v=input;for(const k of el.dataset.key.split('.'))v=v==null?undefined:v[k];
+  if(v!==undefined&&v!==null)el.value=v;
+ });
+ const anyFilled=[...document.querySelectorAll('#goipInputs [data-key]')].some(el=>el.value!=='');
+ if(!anyFilled){try{localStorage.removeItem('ieum_goip_v1')}catch(e){}$('region').value='';$('busanOpt').value='';renderGoip();return}
+ // 저장된 입력을 다시 계산해 점수와 시뮬레이터 기준값도 복원
+ if(saved.input)calculate();
+}
+function calculate(){if(!regionCfg()){$('goipResult').innerHTML='<div class="result"><p class="muted">먼저 시·도를 선택해 주세요.</p></div>';return}if($('region').value==='busan'&&!$('busanOpt').value){$('goipResult').innerHTML='<div class="result"><p class="muted">부산은 자유학기 운영 학기(1개·2개)를 먼저 선택해 주세요.</p></div>';return}let rawInput=readInputs();try{localStorage.setItem('ieum_goip_v1',JSON.stringify({region:$('region').value,busanOpt:$('busanOpt').value,input:rawInput}))}catch(e){}lastInput=JSON.parse(JSON.stringify(rawInput));let activeCfg=regionCfg();if(activeCfg.subject.mode==='lowest'){Object.keys(lastInput.sems).forEach(k=>{let d=lastInput.sems[k];if(d.total!==undefined){let total=Number(d.total||0),e=Number(d.e||0),c=Number((d.art||{}).c||0);d.a=Math.max(0,total-e-c);delete d.total;}})}lastResult=NLAB.computeGoip($('region').value,lastInput);$('goipResult').innerHTML=`<div class="result"><div class="metric"><small>현재 입력 기준 계산 점수</small><strong>${lastResult.total.toFixed(2)} / ${lastResult.totalMax}</strong></div><table class="scoretable"><tr><th>영역</th><th>계산 점수</th><th>만점</th></tr>${lastResult.areas.map(a=>`<tr><td>${esc(a.label)}</td><td>${a.score.toFixed(2)}</td><td>${a.max}</td></tr>`).join('')}</table>${lastResult.needRank?'<p class="bad">교과 석차 입력이 부족해 교과 점수가 완성되지 않았습니다.</p>':''}${lastResult.naesin!==undefined?`<p><b>충남 내신성적 환산값:</b> ${lastResult.naesin.toFixed(2)}</p>`:''}</div>`;$('simResult').textContent='현재 계산 점수: '+lastResult.total.toFixed(2)+' / '+lastResult.totalMax}
+function simulate(){
+ if(!lastResult||!lastInput){$('simResult').textContent='먼저 가내신 계산을 해 주세요.';return}
+ let cfg=NLAB.regionById(lastResult.region),base=lastResult.total;
+ let attInput=JSON.parse(JSON.stringify(lastInput));attInput.attend=attInput.attend||{};
+ [1,2,3].forEach(g=>attInput.attend[g]={absent:0,late:0,early:0,miss:0});
+ let att=NLAB.computeGoip(cfg.id,attInput),volInput=JSON.parse(JSON.stringify(lastInput));
+ if(cfg.vol.mode==='total')volInput.vol.total=999;
+ else [1,2,3].forEach(g=>volInput.vol[g]=999);
+ if(cfg.vol.add)[1,2,3].forEach(g=>volInput.volAdd[g]=cfg.vol.add);
+ let vol=NLAB.computeGoip(cfg.id,volInput),target=Number($('targetTotal').value),remaining=Math.max(0,Number($('remainingSem').value)||0);
+ let candidate=(cfg.subject.sems||[]);
+ if(cfg.id==='busan'&&lastInput.opts&&lastInput.opts.busan2&&cfg.subject.alt2)candidate=cfg.subject.alt2.sems;
+ // 미입력 학기만 남은 학기로 취급하고, 자유학기 제외 옵션은 엔진의 alt2 목록에 없는 학기를 후보에 넣지 않음
+ let allSems=candidate.slice(),lastDone=-1;allSems.forEach((sm,i)=>{let d=(lastInput.sems||{})[sm.g+'-'+sm.s]||{};let has=['a','b','c','d','e'].some(k=>Number(d[k]||0)>0)||d.raw!==undefined&&d.raw!==''&&d.raw!==null;if(has)lastDone=i;});candidate=allSems.filter((sm,i)=>{let d=(lastInput.sems||{})[sm.g+'-'+sm.s]||{};let has=['a','b','c','d','e'].some(k=>Number(d[k]||0)>0)||d.raw!==undefined&&d.raw!==''&&d.raw!==null;return i>lastDone&&!has&&Number(sm.a||0)>0;}).slice(0,remaining);
+ let sumA=candidate.reduce((a,x)=>a+Number(x.a||0),0),sumR=candidate.reduce((a,x)=>a+Number(x.r||0)*100,0),sumAA=candidate.reduce((a,x)=>a+Number(x.aa||0)*5,0);
+ let exact=cfg.subject.mode!=='rank'&&sumA>0,needed=exact?(target-base-sumR-sumAA)/sumA:null;
+ let html=`<p>현재 총점 <b>${base.toFixed(2)}</b></p><p>출결 만점 가정: ${att.total.toFixed(2)}점 (${signed(att.total-base)}점)</p><p>봉사 만점 가정: ${vol.total.toFixed(2)}점 (${signed(vol.total-base)}점)</p>`;
+ if(target){html+=exact?`<p>남은 ${candidate.length}개 학기 계수: Σa=${sumA.toFixed(3)}, 원점수 만점 가정 Σ(r×100)=${sumR.toFixed(2)}, 예체능 만점 가정 Σ(aa×5)=${sumAA.toFixed(2)}</p><p>필요 성취도 평균: <b>${needed.toFixed(2)} / 5</b> (원점수 만점 가정)</p>`:'<p>이 지역은 석차 기반이거나 남은 학기 성취도 계수를 확인할 수 없어 역산할 수 없습니다.</p>'}
+ if(cfg.id==='busan'&&target){let one=JSON.parse(JSON.stringify(lastInput)),two=JSON.parse(JSON.stringify(lastInput));one.opts=one.opts||{};two.opts=two.opts||{};one.opts.busan2=false;two.opts.busan2=true;let r1=NLAB.computeGoip('busan',one),r2=NLAB.computeGoip('busan',two);html+=`<p>부산 자유학기 비교: 1개 학기 ${r1.total.toFixed(2)}점 · 2개 학기 ${r2.total.toFixed(2)}점 · 차이 ${signed(r2.total-r1.total)}점</p>`}
+ $('simResult').innerHTML=html;
+}
+function signed(v){return (v>=0?'+':'')+Number(v).toFixed(2)}
+let subjN=0;
+function addSubject(){subjN++;let id=subjN;let d=document.createElement('div');d.className='sem';d.dataset.subject=id;d.innerHTML=`<div class="row"><div class="field"><label>과목명</label><input data-f="name" placeholder="국어"></div><div class="field"><label>교과군</label><select data-f="group"><option value="">교과군 선택</option><option value="국">국어</option><option value="수">수학</option><option value="영">영어</option><option value="사">사회</option><option value="과">과학</option><option value="기타">기타</option></select></div><div class="field"><label>단위수</label><input data-f="credit" type="number" placeholder="단위수"></div><div class="field"><label>학기</label><select data-f="semester"><option value="">학기 선택</option><option>1학년 1학기</option><option>1학년 2학기</option><option>2학년 1학기</option><option>2학년 2학기</option><option>3학년 1학기</option><option>3학년 2학기</option></select></div></div><div class="semgrid">${[['수행 비율(%)','pRatio'],['수행 점수','pScore'],['중간 비율(%)','mRatio'],['중간 점수','mScore'],['기말 비율(%)','fRatio'],['기말 점수','fScore'],['반 평균(선택)','mean'],['표준편차(선택)','sd']].map(([l,k])=>`<label>${l}<input data-f="${k}" type="number" step="any"></label>`).join('')}<label>받은 성취도(선택)<select data-f="achv"><option value="">미입력</option><option>A</option><option>B</option><option>C</option></select></label><label>진로선택 과목<input data-f="career" type="checkbox"></label></div><button onclick="this.parentElement.remove()">과목 삭제</button>`;$('subjects').appendChild(d)}
+function reportRows(){let rows=[];document.querySelectorAll('[data-subject]').forEach(d=>{let v=k=>d.querySelector(`[data-f="${k}"]`),numv=k=>Number(v(k).value||0),ratio=numv('pRatio')+numv('mRatio')+numv('fRatio'),score=ratio?((numv('pScore')*numv('pRatio')+numv('mScore')*numv('mRatio')+numv('fScore')*numv('fRatio'))/ratio):null;rows.push({name:v('name').value||'과목',group:v('group').value,semester:v('semester').value,credit:numv('credit')||1,raw:score,pRatio:numv('pRatio'),mRatio:numv('mRatio'),fRatio:numv('fRatio'),pScore:numv('pScore'),mScore:numv('mScore'),fScore:numv('fScore'),mean:v('mean').value,sd:v('sd').value,career:v('career').checked,achv:v('achv').value,grade:(()=>{let mu=Number(v('mean').value),sd=Number(v('sd').value);if(sd>0&&v('mean').value!==''){let z=(score-mu)/sd;let pct=100*(1-NLAB.normCdf(z));return NLAB.gradeFromPct(pct,$('gradeScheme').value)}return null})()})});
+return rows;}
+function buildReport(){let rows=reportRows();
+lastReport=NLAB.hsSummary(rows,{scheme:$('gradeScheme').value,careerMode:$('careerMode').value});try{localStorage.setItem('ieum_report_v1',JSON.stringify({rows,scheme:$('gradeScheme').value,careerMode:$('careerMode').value}))}catch(e){}
+let best=rows.filter(r=>r.raw!==null).map(r=>{let mu=Number(r.mean),sd=Number(r.sd),boundary=100,grade=null;if(sd>0&&r.mean!==''){let pct=100*(1-NLAB.normCdf((r.raw-mu)/sd));grade=NLAB.gradeFromPct(pct,$('gradeScheme').value);let zCuts=$('gradeScheme').value==='5'?[1.28155,.412,-.412,-1.28155]:[1.7507,1.2265,.739,.253,-.253,-.739,-1.2265,-1.7507];if(grade>1)boundary=mu+sd*zCuts[grade-2];}else boundary=Math.min(100,Math.ceil(r.raw/10)*10);return {...r,boundary,eff:r.credit*Math.max(0,boundary-r.raw)}}).sort((a,b)=>b.eff-a.eff)[0];
+$('reportResult').innerHTML=`<div class="result"><div class="grid"><div class="metric">가중 평균<strong>${lastReport.all===null?'자료 부족':lastReport.all.toFixed(2)}</strong></div><div class="metric">과목 수<strong>${lastReport.count}</strong></div><div class="metric">총 단위수<strong>${lastReport.credits}</strong></div></div><h3>교과군별 가중 평균</h3>${Object.entries(lastReport.groups).map(([k,v])=>{let rs=rows.filter(r=>r.group===k&&r.raw!==null);let raw=rs.length?rs.reduce((a,r)=>a+r.raw*r.credit,0)/rs.reduce((a,r)=>a+r.credit,0):null;return `<p>${k} · ${v===null?(raw===null?'자료 없음':'가중 평균 '+raw.toFixed(2)+'점'):('등급 평균 '+v.toFixed(2))}</p>`}).join('')}<h3>학기별 가중 평균 추이</h3>${(()=>{let sems=['1학년 1학기','1학년 2학기','2학년 1학기','2학년 2학기','3학년 1학기','3학년 2학기'];return sems.map(sm=>{let rr=rows.filter(r=>r.semester===sm&&r.raw!==null),avg=rr.length?rr.reduce((a,r)=>a+r.raw*r.credit,0)/rr.reduce((a,r)=>a+r.credit,0):null;return `<div style="margin:8px 0"><div style="display:flex;justify-content:space-between"><span>${sm}</span><b>${avg===null?'자료 없음':avg.toFixed(1)+'점'}</b></div><div class="bar"><i style="width:${avg===null?0:Math.max(0,Math.min(100,avg))}%"></i></div></div>`}).join('')})()}<h3>과목별 환산 점수</h3>${rows.map(r=>`<p>${esc(r.name)}: ${r.raw===null?'평가 점수 없음':r.raw.toFixed(1)+'점'} · 단위 ${r.credit}</p>`).join('')}<h3>가장 효율적인 개선 후보</h3><p>${best?esc(best.name)+' (단위수 × 다음 경계까지 '+Math.max(0,best.boundary-best.raw).toFixed(1)+'점 = '+best.eff.toFixed(1)+')':'평가 점수 입력 필요'}</p></div>`}
+function signed2(v){return (v>0?'+':'')+v.toFixed(2)}
+function askChip(q){$('chatInput').value=q;ask()}
+function say(txt,who){let d=document.createElement('div');d.className='bubble '+who;d.textContent=txt;$('chat').appendChild(d);$('chat').scrollTop=$('chat').scrollHeight}
+function ask(){let q=$('chatInput').value.trim();if(!q)return;say(q,'user');$('chatInput').value='';let cfg=lastResult&&NLAB.regionById(lastResult.region),a='';if(!lastResult){a='먼저 가내신 계산 탭에서 지역과 성적을 입력하고 계산해 주세요.'}else if(q.includes('출결')){let x=JSON.parse(JSON.stringify(lastInput));[1,2,3].forEach(g=>x.attend[g]={absent:0,late:0,early:0,miss:0});let r=NLAB.computeGoip(cfg.id,x);a=`현재 출결 점수 ${lastResult.attend.score.toFixed(2)}점에서 출결 만점 가정 시 ${r.attend.score.toFixed(2)}점입니다. 총점 변화는 ${signed(r.total-lastResult.total)}점입니다.`}else if(q.includes('봉사')){let x=JSON.parse(JSON.stringify(lastInput));if(cfg.vol.mode==='total')x.vol.total=999;else [1,2,3].forEach(g=>x.vol[g]=999);let r=NLAB.computeGoip(cfg.id,x);let vt=cfg.vol.table,limits=[];if(Array.isArray(vt)){let maxScore=Math.max(...vt.map(x=>Number(x[1])));limits=[vt.find(x=>Number(x[1])===maxScore)?.[0]]}else if(vt&&typeof vt==='object'){Object.keys(vt).forEach(g=>{let rows=vt[g]||[],maxScore=rows.length?Math.max(...rows.map(x=>Number(x[1]))):null;limits.push(`${g}학년 ${rows.find(x=>Number(x[1])===maxScore)?.[0]??'?'}시간`)})}let limitText=limits.length?limits.join(', '):'계산 엔진에 봉사 만점 시간표가 없습니다.';let addText=cfg.vol.add?` 표 기준 + 가산점 최대 ${cfg.vol.add}점.`:'';a=`현재 봉사 점수 ${lastResult.volunteer.score.toFixed(2)}점, 만점 가정 시 ${r.volunteer.score.toFixed(2)}점입니다. 총점 변화는 ${signed(r.total-lastResult.total)}점입니다. 만점 기준: ${limitText}.${addText}`}else if(q.includes('결석')){let lines=[];[1,2].forEach(n=>{let x=JSON.parse(JSON.stringify(lastInput));x.attend=x.attend||{};x.attend[3]=x.attend[3]||{};x.attend[3].absent=Number(x.attend[3].absent||0)+n;let r=NLAB.computeGoip(cfg.id,x);lines.push(`미인정 결석 +${n}일: 출결 ${r.attend.score.toFixed(2)}점 (${signed(r.attend.score-lastResult.attend.score)}), 총점 ${r.total.toFixed(2)}점 (${signed(r.total-lastResult.total)})`)});a=lines.join('\\n')+'\\n(3학년 입력에 추가한 가정입니다.)'}else if(q.includes('기말')){let saved=JSON.parse(localStorage.getItem('ieum_report_v1')||'null'),rows=saved?.rows||[];let best=rows.filter(r=>Number(r.sd)>0&&r.mean!==''&&Number(r.fRatio)>0).map(r=>{let cut=Number(r.mean)+Number(r.sd)*($('gradeScheme').value==='5'?1.28155:1.75069);let req=(cut*(Number(r.pRatio||0)+Number(r.mRatio||0)+Number(r.fRatio||0))-Number(r.pScore||0)*Number(r.pRatio||0)-Number(r.mScore||0)*Number(r.mRatio||0))/Number(r.fRatio);return {name:r.name||'과목',req,cut}});a=best.length?best.map(x=>`${x.name}: 1등급 참고 경계 ${x.cut.toFixed(1)}점, 기말 필요 점수 ${x.req.toFixed(1)}점`).join('\\n'):'반 평균·표준편차와 평가 비율을 내신 분석에 입력해 주세요.'}else if(q.includes('수행')){let saved=JSON.parse(localStorage.getItem('ieum_report_v1')||'null'),rows=saved?.rows||[],best=rows.sort((a,b)=>Number(b.pRatio||0)-Number(a.pRatio||0))[0];a=best?`수행 비율이 가장 큰 과목은 ${best.name||'과목 미입력'} (${Number(best.pRatio||0)}%)입니다.`:'내신 분석 과목을 먼저 입력해 주세요.'}else if(q.includes('학기 평균')||q.includes('목표')){a='목표 총점과 남은 반영 학기 수를 목표 시뮬레이터에 입력해 보세요. 지역별 산식에 따라 학기별 성취도 환산이 달라질 수 있어, 단순 평균으로 합격 가능성을 판단하지 않습니다.'}else if(q.includes('과목')){if(lastReport){let g=Object.entries(lastReport.groups).filter(x=>x[1]!==null).sort((a,b)=>a[1]-b[1]);a=g.length?`현재 분석에서 평균이 낮은 교과군은 ${g[0][0]}(${g[0][1].toFixed(2)})입니다. 단위수와 실제 올릴 수 있는 점수를 함께 고려해 과목별 학습 계획을 세우세요.`:'내신 분석 탭에서 과목별 점수를 입력하면 교과군별 현황을 볼 수 있습니다.'}else a='내신 분석 탭에서 과목별 수행·중간·기말 점수를 입력한 뒤 리포트를 생성해 주세요.'}else a=`현재 지역은 ${cfg.name}이고 계산 점수는 ${lastResult.total.toFixed(2)}점입니다. 출결·봉사·지역별 요점 카드를 확인해 주세요.`;say(a,'bot')}
+$('chatInput').addEventListener('keydown',e=>{if(e.key==='Enter')ask()});
+function regionCards(){const cfg=regionCfg();if(!cfg){$('regionCards').innerHTML='<article class="card"><p class="muted">먼저 시·도를 선택해 주세요.</p></article>';return}$('regionCards').innerHTML=`<article class="card"><h3>${cfg.name}</h3><p class="muted">${cfg.year}학년도 · 총점 ${cfg.total}점 체계 · ${esc(cfg.tag)}</p><p><b>계산식</b><br>${esc(cfg.formula)}</p><ul>${(cfg.notes||[]).map(n=>`<li>${esc(n)}</li>`).join('')}</ul><small>출처: ${esc(cfg.src)}</small></article>`}
+function syncRegion(){const rid=$('region').value;const cfg=regionCfg();const bf=$('busanOptField');if(bf)bf.hidden=!cfg||cfg.id!=='busan';const r2=$('regionRegions');if(r2&&r2.value!==(rid||''))r2.value=rid||'';const si=$('simRegion');if(!cfg){if(lastResult){lastResult=null;lastInput=null;const gr=$('goipResult');if(gr)gr.innerHTML='';const sr=$('simResult');if(sr)sr.textContent='먼저 가내신 계산 탭에서 성적을 입력해 주세요.';}if(si)si.textContent='먼저 시·도를 선택해 주세요.';regionCards();return}if(lastResult&&lastResult.region!==cfg.id){lastResult=null;lastInput=null;const gr=$('goipResult');if(gr)gr.innerHTML='';const sr=$('simResult');if(sr)sr.textContent='먼저 가내신 계산 탭에서 성적을 입력해 주세요.';}if(si)si.innerHTML=`현재 선택한 시·도: <b>${cfg.name}</b> · ${cfg.year}학년도 · 총점 ${cfg.total}점 체계 (${esc(cfg.tag)})`;regionCards()}
+setupRegions();restoreGoip();regionCards();addSubject();restoreReport();
+function blankRow(r){const n=String(r.name??'').trim();const noScores=['pRatio','mRatio','fRatio','pScore','mScore','fScore'].every(k=>!Number(r[k]||0));return (n===''||n==='과목')&&noScores&&!String(r.mean??'').trim()&&!String(r.sd??'').trim()&&!String(r.achv??'').trim()}
+function restoreReport(){try{let saved=JSON.parse(localStorage.getItem('ieum_report_v1')||'null');if(saved&&saved.rows){const rows=saved.rows.filter(r=>!blankRow(r));if(!rows.length){try{localStorage.removeItem('ieum_report_v1')}catch(e){}$('gradeScheme').value='';$('careerMode').value='';return}$('gradeScheme').value=saved.scheme||'';$('careerMode').value=saved.careerMode||'';$('subjects').innerHTML='';subjN=0;rows.forEach(r=>{addSubject();let d=$('subjects').lastElementChild;Object.keys(r).forEach(k=>{let el=d.querySelector(`[data-f="${k}"]`);if(el){if(el.type==='checkbox')el.checked=!!r[k];else el.value=r[k]??''}})})}}catch(e){}}
+window.ieumCollectData=function(){let goip=null;try{goip={region:$('region').value,busanOpt:$('busanOpt').value,input:readInputs()}}catch(e){}let report=null;try{report={rows:reportRows(),scheme:$('gradeScheme').value,careerMode:$('careerMode').value}}catch(e){}return {goip,report,goal:{target:$('targetTotal').value||'',remaining:$('remainingSem').value||''}}};
+window.ieumApplyData=function(payload){if(!payload)return;try{if(payload.goip)localStorage.setItem('ieum_goip_v1',JSON.stringify(payload.goip));if(payload.report)localStorage.setItem('ieum_report_v1',JSON.stringify(payload.report));}catch(e){}if(payload.goal){$('targetTotal').value=payload.goal.target??'';if(payload.goal.remaining!==''&&payload.goal.remaining!=null)$('remainingSem').value=payload.goal.remaining}if(payload.goip)restoreGoip();if(payload.report)restoreReport();try{if(lastResult)simulate()}catch(e){}};
+
+</script></body></html>
