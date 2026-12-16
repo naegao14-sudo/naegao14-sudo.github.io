@@ -1,23 +1,29 @@
 # 이음진학 v4 — 정적 사이트 + Supabase 로그인·자동 저장
 
-## 파일 구성 (7개)
-- `index.html` — 전체 화면·계산기·분석·코치·로그인 UI
+## 파일 구성 (8개)
+- `index.html` — 전체 화면·계산기·분석·코치·로그인 UI (head에 구글 애드센스 `ca-pub-4233388382732822`)
 - `calc.js` — 2027학년도 17개 시·도 계산 엔진
 - `supabase-config.js` — Supabase URL 및 공개 anon/publishable key
 - `app-backend.js` — Gmail 인증 링크 가입, 아이디 로그인, 자동 저장
 - `supabase-schema.sql` — profiles, username RPC, student_data 및 RLS
 - `privacy.html` — 개인정보 안내
+- `ads.txt` — 애드센스 게시자 확인 파일 (`google.com, pub-4233388382732822, DIRECT, f08c47fec0942fa0`)
 - `README.md` — 설치 안내
 
 ## GitHub 업로드
-저장소 `naegao14-sudo/ieum-jinhak`의 최상위(root)에 7개 파일을 올리면 GitHub Pages `main / (root)`에서 바로 배포됩니다.
-배포 주소: `https://naegao14-sudo.github.io/ieum-jinhak/`
+- 루트 사이트 저장소 `naegao14-sudo/naegao14-sudo.github.io` (main / root) → **https://naegao14-sudo.github.io/**
+- 같은 파일을 `naegao14-sudo/ieum-jinhak` (main / root)에도 두면 **https://naegao14-sudo.github.io/ieum-jinhak/** 에서도 열립니다.
+- 애드센스는 도메인 루트의 `https://naegao14-sudo.github.io/ads.txt` 파일을 확인하므로 루트 저장소에 `ads.txt`가 있어야 합니다.
+
+## 구글 애드센스
+- `index.html` head에 `<meta name="google-adsense-account" content="ca-pub-4233388382732822">`와 `adsbygoogle.js?client=ca-pub-4233388382732822` 스크립트를 넣었습니다.
+- 광고 게재는 애드센스 사이트 심사 승인 후 광고 단위(또는 자동 광고)를 켜야 시작됩니다.
 
 ## Supabase 설정
 1. SQL Editor에서 `supabase-schema.sql` 전체를 실행합니다.
 2. `supabase-config.js`의 URL과 공개 publishable key를 설정합니다. `service_role`/secret key는 브라우저 파일에 넣지 않습니다.
 3. Authentication → Sign In / Providers → Email provider를 켜고 Confirm email을 활성화합니다.
-4. URL Configuration의 Site URL·Redirect URLs에 `https://naegao14-sudo.github.io/ieum-jinhak/`를 등록합니다.
+4. URL Configuration의 Site URL은 `https://naegao14-sudo.github.io/`, Redirect URLs에는 `https://naegao14-sudo.github.io/**`, `https://naegao14-sudo.github.io/ieum-jinhak/**`를 등록합니다.
 
 ## 로그인·회원가입 흐름 (v4)
 - 상단 **로그인** 탭 안에 `로그인` | `회원가입` 서브 탭이 있습니다.
